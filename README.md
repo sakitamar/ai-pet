@@ -5,7 +5,7 @@
 <p><img src="gpt-pet/characters/claude/idle.webp" width="260" alt="GPT 娘"> <img src="gemini-pet/characters/claude/idle.webp" width="260" alt="Gemini 娘"></p>
 
 > 非官方同人项目，和 OpenAI、Google、Anthropic 都没有关系。
-> **角色和动画禁止商用**，见下面的「许可」。
+> **角色和动画禁止商用**，见下面的「许可」和「致谢与来源」。
 
 ## 使用
 
@@ -26,7 +26,7 @@ powershell -ExecutionPolicy Bypass -File autostart.ps1
 | | 从哪来 | 需要装什么 |
 |---|---|---|
 | GPT 娘 | 用本机 Codex 已登录的账号查询 | 只要有 Codex |
-| Gemini 娘 | 读 AntigravityContextMeter 插件存在本机的数据 | **可选**。不装就不显示额度，动作照常 |
+| Gemini 娘 | 读 [AntigravityContextMeter 插件](https://github.com/elviscjn-cjn/antigravity-context-viewer)存在本机的数据 | **可选**。不装就不显示额度，动作照常 |
 
 ## 她会读什么
 
@@ -50,9 +50,39 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 ## 许可
 
-| 内容 | 来源 | 许可 |
-|---|---|---|
-| 代码 | 改自 [anananlisr/claudia-pet-codex](https://github.com/anananlisr/claudia-pet-codex) ← [kirito1207/claudia-pet](https://github.com/kirito1207/claudia-pet) ← [lokicorvus/crosspet](https://github.com/lokicorvus/crosspet)；物理部分摘自 [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet)；放大算法来自 [bloc97/Anime4K](https://github.com/bloc97/Anime4K) | MIT，见 [LICENSE](LICENSE) |
-| 角色、动画、图标（各 `characters/` 和 `AppIcon.ico`） | [hunmer/aboutme-pets](https://github.com/hunmer/aboutme-pets) 的 GPT、Gemini 动作包，形象基于 CrossPet 的立绘 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)：**署名、禁止商用、相同方式共享** |
+- **代码：** MIT，见 [LICENSE](LICENSE)。
+- **角色、动画、图标**（各 `characters/` 和 `AppIcon.ico`）：[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)，**必须署名、禁止商用、改编后用同样的许可**。
 
-公开使用这些素材时，请署名 hunmer/aboutme-pets 和 lokicorvus/crosspet。完整出处和改动见 [NOTICE.md](NOTICE.md)。如果你是素材作者，对使用方式有意见，请提 Issue，会马上修改或移除。
+## 致谢与来源
+
+转载或改编时，请把这一节一起保留。
+
+**角色、动画、图标（CC BY-NC-SA 4.0，署名、禁止商用、相同方式共享）**
+
+| 谁 | 用在哪 |
+|---|---|
+| [hunmer/aboutme-pets](https://github.com/hunmer/aboutme-pets) | GPT 娘、Gemini 娘的全部动画和头像 |
+| [lokicorvus/CrossPet](https://github.com/lokicorvus/crosspet) | 两只的基准立绘，上面的动画据此生成 |
+| B 站 **ZipZipPipe** | GPT 娘的角色设定「御姐白龙」 |
+| 社区流行的 Gemini 娘设定 | Gemini 娘的形象；CrossPet 列出的参考是 [lshhhhhhh/ai-school-op](https://github.com/lshhhhhhh/ai-school-op) 和 [AwesomeHou/openpet-ai-girls](https://github.com/AwesomeHou/openpet-ai-girls)，最初由谁创作未能确认 |
+
+**代码（MIT）**
+
+| 谁 | 用在哪 |
+|---|---|
+| [anananlisr/claudia-pet-codex](https://github.com/anananlisr/claudia-pet-codex) | 直接上游，Codex 适配版 |
+| [kirito1207/claudia-pet](https://github.com/kirito1207/claudia-pet) | Windows 桌宠主体 |
+| [lokicorvus/CrossPet](https://github.com/lokicorvus/crosspet) 及其贡献者 | claudia-pet 的基础代码和设计 |
+| [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | 拖拽、抛掷的物理公式；右键菜单参照了它的样式 |
+| [bloc97/Anime4K](https://github.com/bloc97/Anime4K) | 动画放大算法 |
+
+**运行时用到**
+
+| 谁 | 用在哪 |
+|---|---|
+| Microsoft WebView2 | 显示画面；编译时下载，仓库里不含，许可随成品附带 |
+| [elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | 可选的额度插件；本项目只读它存在本机的数据，没有使用它的代码 |
+
+以上作者没有为本项目背书。
+
+更细的出处和改动记录见 [NOTICE.md](NOTICE.md)，各项目的许可原文在 [licenses/](licenses)。如果你是素材或代码的作者，对使用方式有意见，请提 Issue，会马上修改或移除。

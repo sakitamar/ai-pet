@@ -82,13 +82,13 @@ html.frozen *, html.frozen *::before, html.frozen *::after { animation-play-stat
 @keyframes dash { 0%, 55% { transform: none; } 100% { transform: translateX(28%) rotate(4deg); opacity: 0; } }
 /* 名牌和额度垫一层半透明白底、字用深棕色：深色或花哨的壁纸上也看得清 */
 #caption, #quota { --halo: calc(1px * var(--k)); text-shadow: 0 0 var(--halo) #fff, 0 0 calc(var(--halo) * 2) #fff, 0 0 calc(var(--halo) * 3) rgba(255,255,255,.9), 0 0 calc(var(--halo) * 4) rgba(255,255,255,.7); }
-#caption { margin-top: calc(-2px * var(--k)); padding: calc(2px * var(--k)) calc(9px * var(--k)); border-radius: calc(8px * var(--k)); background: rgba(255,255,255,.84);
+#caption { margin-top: calc(-2px * var(--k)); padding: calc(2px * var(--k)) calc(9px * var(--k)); border-radius: calc(8px * var(--k)); background: rgba(255,255,255,.45);
   color: #3d2519; font-weight: 700; font-size: calc(11px * var(--k)); min-height: calc(14px * var(--k));
   max-width: calc(236px * var(--k)); box-sizing: border-box; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #caption:empty { visibility: hidden; }
 html.no-name #caption { display: none; }
 #quota { max-width: calc(236px * var(--k)); text-align: center; line-height: 1.35; margin-top: calc(2px * var(--k)); padding: calc(1px * var(--k)) calc(8px * var(--k));
-  border-radius: calc(7px * var(--k)); background: rgba(255,255,255,.84); color: #3d2519; font-weight: 700; font-size: calc(10px * var(--k)); }
+  border-radius: calc(7px * var(--k)); background: rgba(255,255,255,.45); color: #3d2519; font-weight: 700; font-size: calc(10px * var(--k)); }
 #quota:empty { display: none; }
 #quota div { white-space: nowrap; }
 #quota.low { color: #b02a1d; }
